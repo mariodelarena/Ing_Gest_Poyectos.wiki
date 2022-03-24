@@ -13,3 +13,6 @@ Además, se responsabiliza de cumplir con los plazos de entrega previstos, tiene
 
 * En un «grupo de trabajo» las personas tienen una asignación específica de tareas, responsabilidades, y siguen un proceso o pautas de ejecución y cada uno responde de forma individual.
 * Un «equipo» tiene espíritu de colaboración y un propósito común, todos aportan y colaboran con el propietario del producto en el desarrollo de la pila del producto, participan en la toma de decisiones, y respetan las opiniones y aportes de los demás.
+
+## Scrum master
+» Es el responsable del cumplimiento de las reglas del marco de scrum

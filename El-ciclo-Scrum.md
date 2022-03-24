@@ -74,3 +74,4 @@ glosario
 esquema
 preguntas
 enlaces
+https://www.youtube.com/watch?v=alafvKVTICA Vídeo explicativo de gráfico burn down

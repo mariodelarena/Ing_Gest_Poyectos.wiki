@@ -1,4 +1,4 @@
-# ROLES
+# Roles
 ## Propietario del producto
 » Es quien toma las decisiones del cliente. Su responsabilidad es el valor del producto. Este rol debe recaer únicamente en una persona y debe tener el conocimiento y las atribuciones necesarias para tomar las decisiones que le corresponden. Sus responsabilidades son:
 

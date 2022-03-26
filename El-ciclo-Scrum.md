@@ -90,6 +90,32 @@ Esta manera de trabajo supone encontrar otras maneras de sincronizar entregas.
 Estima y prioriza una lista de historias de usuario, normalmente la pila del producto. Se basa en gestión visual con notas, a la izquierda las
 menores, a la derecha las mayores.
 
+### Kanban
+
+Gestiona, de forma visual, un flujo continuo de avance sin sprints.
+
+Se posicionan las tareas en un tablero ordenadas según su estado de izquierda a derecha. La ausencia de sprints provoca retrasos.
+
+El WIP es el número máximo de tareas que pueden estar a la vez en la misma fase.
+
+### Trabajo en pareja
+
+Dos personas realizan una tarea. Mientras uno la lleva a cabo, el otro supervisa.
+
+### Técnicas a prueba de errores
+
+Modos de trabajo que impiden la producción de errores. Emplea técnicas poka-yoke que hacen imposible el error humano o lo resaltan.
+
+Los sistemas de control andon resaltan con colores.
+
+### Gráfico de producto
+
+Herramienta de planificación del propietario. Representa la evolución previsible y estima pesimista, realista y optimista. Representa el esfuerzo estimado frente a el tiempo (sprints).
+
+### Diagramas para retrospectivas: espina de pez y árbol
+
+Representa las relaciones causa-efecto. Tras identificar el problema se enumeran posibles causas.
+Se suelen utilizar para alcanzar conclusiones positivas de una situación problemática. Se emplean los elementos del árbol para representar los medios o recursos mediante los que solucionar un problema y los posibles resultados.
 
 glosario
 esquema
@@ -99,3 +125,5 @@ enlaces
 https://www.youtube.com/watch?v=alafvKVTICA Vídeo explicativo de gráfico burn down
 
 https://www.youtube.com/watch?v=KUpntPje0Es Vídeo explicativo de estimación en pared
+
+https://www.youtube.com/watch?v=jdyodO-uFBk Vídeo explicativo de gráfico de producto

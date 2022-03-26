@@ -4,21 +4,21 @@
 Facilitan el desarrollo de los principios ágiles.
 * Pila del producto
 
-> **Entrega de valor**: permite asumir la variabilidad del entorno del cliente y centrar los esfuerzos en las historias más importantes.
+> **Entrega de valor**: permite asumir la variabilidad del entorno del cliente y centrar los esfuerzos en los importante.
 
-> **Desarrollo iterativo e incremental**: documento vivo que permite el principio de desarrollo iterativo, haciendo cambios en sus historias y en su prioridad.
+> **Desarrollo iterativo e incremental**: permite el principio de desarrollo iterativo.
 
-> **Operativa visible**: es un radiador de información mediante el que el propietario del producto y el equipo comparten la visión del producto en todo momento.
+> **Operativa visible**: el propietario del producto y el equipo comparten la visión del producto.
 
 * Pila del sprint
 
 > **Desarrollo iterativo e incremental**: delimita el trabajo de un sprint y marca el avance.
 
-> **Operativa visible**: herramienta de comunicación interna para el equipo para consultar el estado del sprint.
+> **Operativa visible**: para consultar el estado del sprint.
 
 * Incremento
 
-> **Entrega de valor**: la presentación de una parte terminada y lista al final de cada sprint permite comprobar si está produciendo valor.
+> **Entrega de valor**: la presentación final de cada sprint que permite comprobar si está produciendo valor.
 
 > **Desarrollo iterativo e incremental**: marca el ritmo de avance.
 
@@ -26,7 +26,7 @@ Facilitan el desarrollo de los principios ágiles.
 
 * Sprint
 
-> **Mejora continua**: pararse a reflexionar sobre cómo mejorar la calidad del producto y de los sistemas de trabajo en iteraciones breves.
+> **Mejora continua**: cómo mejorar la calidad en iteraciones breves.
 
 > **Desarrollo iterativo e incremental**: unidad de tiempo durante el que se construye cada incremento.
 
@@ -34,11 +34,11 @@ Facilitan el desarrollo de los principios ágiles.
 
 > **Operativa visible**: permite la identificación de impedimentos a tiempo.
 
-> **Cadencia y sincronización global**: marca la cadencia de las entregas mediante timeboxing. Predice la frecuencia de reuniones y de fechas de entrega, y sincroniza el trabajo de diferentes equipos.
+> **Cadencia y sincronización global**: marca la cadencia de las entregas mediante timeboxing. Predice reuniones y entregas, y sincroniza el trabajo.
 
 * Reunión de planificación del sprint
 
-> **Entrega de valor**: reunión entre equipo y el product owner profundizando en el conocimiento común.
+> **Entrega de valor**: reunión entre equipo y el product owner.
 
 * Scrum diario
 
@@ -52,26 +52,50 @@ Facilitan el desarrollo de los principios ágiles.
 
 * Retrospectiva del sprint
 
-> **Mejora continua**: se analizan los métodos de trabajo empleados para decidir qué modificar o eliminar.
+> **Mejora continua**: se analizan los métodos de trabajo para decidir qué modificar o eliminar.
 
 ### Prácticas para flexibilizar scrum
 
-La comunidad profesional aporta «prácticas» para realizar el proyecto. Las más empleadas son el gráfico burn down y la estimación de póquer.
-
 * Gráfico burn down
 
-Se actualiza durante el sprint para monitorizar el ritmo de avance. Es útil para la detección temprana de desviaciones.
-• **Eje Y**: puntos de trabajo sin realizar.
-• **Eje X**: días del sprint.
-Con el esfuerzo pendiente para cada tarea, hasta que se termina, se actualiza el gráfico.
+Se actualiza durante el sprint para monitorizar el ritmo de avance. Es útil para la detección temprana de desviaciones. En el eje Y representa puntos de trabajo sin realizar; y el en Y, lo días.
 
-El avance ideal de un sprint es una diagonal continua y gradual hasta el último día aunque no es lo habitual. 
+El avance ideal es una diagonal continua y gradual hasta el último día aunque no es lo habitual. Si la línea de avance se mantiene durante varios días muy por encima de la diagonal el sprint necesita más tiempo. Cuando ocurre lo contrario, acabará antes.
 
-Si la línea de avance se mantiene durante varios días muy por encima de la
-diagonal el sprint necesita más tiempo. Cuando ocurre lo contrario, acabará antes.
+* Estimación de póquer
+
+Se utiliza para conducir las reuniones de estimación del esfuerzo y la duración de las tareas.
+
+Cada participante dispone de cartas y en cada estimación muestra la suma del esfuerzo.
+El uso más extendido es una baraja en sucesión de Fibonacci en la que una cifra muestra cada tarea.
+Se usa un símbolo de duda, otro de descanso y otro infinito (la tarea excede el esfuerzo).
+
+Este método es más ameno y evita discusiones y faltas de participación.
+
+### Estimación sin puntos de historia
+
+Los puntos de historia no son una buena medida de productividad: son relativos y dependen de cada equipo. 
+
+Requiere tomar medidas alternativas para sincronizar el ritmo de trabajo e identificar impedimentos con antelación. Permiten 
+priorizar de manera intuitiva y detectar historias que requieren más análisis antes de pasarlas a producción.
+
+### #NoEstimates
+
+Reacción al mal uso de las estimaciones en agilidad: renegar por completo de ellas.
+
+Esta manera de trabajo supone encontrar otras maneras de sincronizar entregas.
+
+### Estimación en pared
+
+Estima y prioriza una lista de historias de usuario, normalmente la pila del producto. Se basa en gestión visual con notas, a la izquierda las
+menores, a la derecha las mayores.
+
 
 glosario
 esquema
 preguntas
 enlaces
+
 https://www.youtube.com/watch?v=alafvKVTICA Vídeo explicativo de gráfico burn down
+
+https://www.youtube.com/watch?v=KUpntPje0Es Vídeo explicativo de estimación en pared

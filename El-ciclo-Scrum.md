@@ -34,4 +34,29 @@ Los tres artefactos clave son:
 
 ## Pila del producto: los requisitos del cliente
 Es el inventario de funcionalidades, mejoras, tecnología y corrección de errores que deben incorporarse al producto a través de los sucesivos
-sprints. Contiene información viva, en continua evolución, y es una herramienta que facilita la comunicación de información al equipo. El propietario del producto mantendrá las historias de la pila ordenadas según su prioridad. El grado de concreción de las historias de usuario deberá ser proporcional a su prioridad. Las más prioritarias deben estar lo bastante detalladas como para descomponerse en tareas y pasar al siguiente sprint. Las tareas de priorización, detalle y preestimación de las historias, previas al sprint, se suelen llamar «refinado» o «preparación», pero nunca deberían consumir más del 10% de la capacidad de trabajo del equipo. En la «reunión de planificación del sprint», se descomponen las «historias» en «tareas».
+sprints. Contiene información viva, en continua evolución, y es una herramienta que facilita la comunicación de información al equipo. El propietario del producto mantendrá las historias de la pila ordenadas según su prioridad.
+
+El grado de concreción de las historias de usuario deberá ser proporcional a su prioridad. Las más prioritarias deben estar lo bastante detalladas como para descomponerse en tareas y pasar al siguiente sprint. Las tareas de priorización, detalle y preestimación de las historias, previas al sprint, se suelen llamar «refinado» o «preparación», pero nunca deberían consumir más del 10% de la capacidad de trabajo del equipo. En la «reunión de planificación del sprint», se descomponen las «historias» en «tareas». La responsabilidad de estimar el esfuerzo previsible es de los desarrolladores.
+
+Las historias de usuario de la pila del producto que pueden ser incorporados a un sprint se denominan «preparadas» o «ready». El objetivo de la pila del producto es describir el estado que tendrá el producto en el futuro y que dibuja la visión compartida por el equipo para planificar.
+
+## Pila del sprint
+La «pila del sprint» o «sprint backlog» es la lista de todas las tareas necesarias para construir las historias de usuario que se van a realizar en un sprint. En ella las historias de usuario se descomponen en unidades de tamaño adecuado. Todo el equipo colabora, indicando para cada tarea el esfuerzo
+previsto para realizarla. Las tareas de mayor tamaño se dividen en otras, de modo una sola nunca dure más de un día de trabajo. La pila del sprint
+es territorio de los desarrolladores, por lo que son los únicos que pueden modificarla durante el sprint. Proporciona además comunicación visual directa y herramientas colaborativas como Todoist, Flow o Trello. Lo apropiado es utilizar los siguientes criterios:
+* Debe incluir sólo la información necesaria
+  * Lista de tareas
+  * Persona responsable de cada tarea
+  * Estado en el que se encuentra y «esfuerzo» que queda para completarla
+* Debe servir de medio para registrar el «esfuerzo» que le queda a cada tarea
+* Debe facilitar la consulta y la comunicación diaria y directa del equipo
+
+La pila del sprint debe definir y estar alineada con el objetivo del sprint, que marca
+un hito en el avance hacia la visión del producto.
+## Incremento
+Es la parte de producto producida en un sprint y que se encuentra en condiciones de ser entregada al cliente; es decir: terminada, probada y operativa.
+Idealmente, en scrum:
+* Cada elemento de la pila del producto se refiere a funcionalidades entregables, no a trabajos internos del tipo «diseño de la base de datos».
+* Se produce un incremento en cada iteración / sprint.
+
+Si la parte desarrollada requiere documentación, tienen que estar realizados de forma entregable al cliente. El objetivo del incremento es cumplir con las medidas de calidad. La "definición de hecho", debe ser conocida y compartida por todo el equipo, y el incremento no se considera terminado hasta que no se alcanza el criterio de “hecho”.

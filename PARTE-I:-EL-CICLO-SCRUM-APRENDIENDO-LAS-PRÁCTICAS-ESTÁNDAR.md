@@ -163,6 +163,10 @@ La estimación se hace con un tiempo ideal con condiciones ideales aunque el tie
 
 Que la revisión del sprint consiste en analizar qué se está construyendo y sus funcionalidades, mientras que una reunión retrospectiva se centra en el marco del trabajo, el cómo está trabajando el equipo, analizando debilidades y fortalezas para que este mejore en la realización del siguiente sprint.
 
+**¿Qué responsabilidades tiene el Scrum master?**
+
+Se asegura que el cumplimiento de las normas es entendido por la organización y se trabaja conforme a ellas. Además, asesora y da la formación necesaria al propietario del producto y a los desarrolladores, y configura, diseña y mejora de forma continua las prácticas ágiles de la organización. También es responsabilidad suya moderar las reuniones de scrum diarias, gestionar las dificultades de dinámica de grupo que puedan surgir en el equipo, y solucionar los impedimentos detectados durante el scrum diario para que el sprint siga avanzando.
+
 
 # **Enlaces**
 ***

@@ -117,7 +117,7 @@ Herramienta de planificación del propietario. Representa la evolución previsib
 Representa las relaciones causa-efecto. Tras identificar el problema se enumeran posibles causas.
 Se suelen utilizar para alcanzar conclusiones positivas de una situación problemática. Se emplean los elementos del árbol para representar los medios o recursos mediante los que solucionar un problema y los posibles resultados.
 
-# **glosario**
+# **Glosario**
 ***
 
 
@@ -126,8 +126,10 @@ Se suelen utilizar para alcanzar conclusiones positivas de una situación proble
 
 ![image](https://user-images.githubusercontent.com/101205257/160376760-95bd4075-972c-49d6-bf96-5492cdd3e95d.png)
 
-preguntas
-enlaces
+# **Preguntas**
+***
+
+# **Enlaces**
 
 https://www.youtube.com/watch?v=alafvKVTICA Vídeo explicativo de gráfico burn down
 

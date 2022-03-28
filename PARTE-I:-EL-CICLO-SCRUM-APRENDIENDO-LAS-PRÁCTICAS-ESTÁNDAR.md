@@ -100,3 +100,7 @@ Idealmente, en scrum:
 * Se produce un incremento en cada iteración / sprint.
 
 Si la parte desarrollada requiere documentación, tienen que estar realizados de forma entregable al cliente. El objetivo del incremento es cumplir con las medidas de calidad. La "definición de hecho", debe ser conocida y compartida por todo el equipo, y el incremento no se considera terminado hasta que no se alcanza el criterio de “hecho”.
+
+# **Enlaces**
+***
+https://integrait.com.mx/blog/roles-de-scrum/#:~:text=Scrum%20establece%20cinco%20eventos%20para,y%20la%20Retrospectiva%20del%20Sprint.

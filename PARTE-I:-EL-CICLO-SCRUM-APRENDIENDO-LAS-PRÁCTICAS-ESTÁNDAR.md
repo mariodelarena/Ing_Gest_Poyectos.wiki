@@ -102,6 +102,12 @@ Idealmente, en scrum:
 
 Si la parte desarrollada requiere documentación, tienen que estar realizados de forma entregable al cliente. El objetivo del incremento es cumplir con las medidas de calidad. La "definición de hecho", debe ser conocida y compartida por todo el equipo, y el incremento no se considera terminado hasta que no se alcanza el criterio de “hecho”.
 
+### Medición y estimación ágil
+La medición tiene el objetivo de planificar de forma realista, marcar el ritmo del avance, sincronizar grupos y cerrar fechas de entrega pero no se debe abusar de ello. Hay dos conceptos clave:
+-	 Scrum mide el trabajo que queda y no el realizado para estimar el esfuerzo y tiempo del trabajo y determinar el avance de proyecto.
+-	Se mide empleando unidades relativas ya que no podemos prever de forma absoluta el trabajo ni el tiempo exacto que se va a tardar. Se suele usar el <<punto >> para ello. Este dependerá de la organización según las circunstancias y el criterio empleado.
+La estimación se hace con un tiempo ideal con condiciones ideales aunque el tiempo real no va a ser el mimo y hay que ser consciente de ello.
+
 # **Glosario**
 ***
 

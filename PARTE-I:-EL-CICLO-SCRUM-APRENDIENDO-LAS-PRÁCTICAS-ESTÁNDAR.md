@@ -107,6 +107,7 @@ Si la parte desarrollada requiere documentación, tienen que estar realizados de
 
 # **Esquema**
 ***
+![image](https://user-images.githubusercontent.com/101209002/160385998-b7fab272-f213-4867-a1b1-31435658ea2d.png)
 
 # **Preguntas**
 ***

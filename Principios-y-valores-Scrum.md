@@ -79,18 +79,18 @@ Los puntos de historia no son una buena medida de productividad: son relativos y
 Requiere tomar medidas alternativas para sincronizar el ritmo de trabajo e identificar impedimentos con antelación. Permiten 
 priorizar de manera intuitiva y detectar historias que requieren más análisis antes de pasarlas a producción.
 
-### #NoEstimates
+*  #NoEstimates
 
 Reacción al mal uso de las estimaciones en agilidad: renegar por completo de ellas.
 
 Esta manera de trabajo supone encontrar otras maneras de sincronizar entregas.
 
-### Estimación en pared
+*  Estimación en pared
 
 Estima y prioriza una lista de historias de usuario, normalmente la pila del producto. Se basa en gestión visual con notas, a la izquierda las
 menores, a la derecha las mayores.
 
-### Kanban
+*  Kanban
 
 Gestiona, de forma visual, un flujo continuo de avance sin sprints.
 
@@ -98,21 +98,21 @@ Se posicionan las tareas en un tablero ordenadas según su estado de izquierda a
 
 El WIP es el número máximo de tareas que pueden estar a la vez en la misma fase.
 
-### Trabajo en pareja
+*  Trabajo en pareja
 
 Dos personas realizan una tarea. Mientras uno la lleva a cabo, el otro supervisa.
 
-### Técnicas a prueba de errores
+*  Técnicas a prueba de errores
 
 Modos de trabajo que impiden la producción de errores. Emplea técnicas poka-yoke que hacen imposible el error humano o lo resaltan.
 
 Los sistemas de control andon resaltan con colores.
 
-### Gráfico de producto
+*  Gráfico de producto
 
 Herramienta de planificación del propietario. Representa la evolución previsible y estima pesimista, realista y optimista. Representa el esfuerzo estimado frente a el tiempo (sprints).
 
-### Diagramas para retrospectivas: espina de pez y árbol
+*  Diagramas para retrospectivas: espina de pez y árbol
 
 Representa las relaciones causa-efecto. Tras identificar el problema se enumeran posibles causas.
 Se suelen utilizar para alcanzar conclusiones positivas de una situación problemática. Se emplean los elementos del árbol para representar los medios o recursos mediante los que solucionar un problema y los posibles resultados.

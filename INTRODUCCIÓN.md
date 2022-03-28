@@ -58,13 +58,26 @@ Hay que tener en cuenta que las características de scrum encajen con las de la 
 *  Además, scrum se caracteriza también por el trabajo en equipos autónomos y autogestionados, que comparten su conocimiento y aprenden juntos. 
 
 # **Glosario**
+***
 
+Gestión ágil: forma iterativa de gestionar los proyectos de desarrollo de software que se basa en realizar entregas de forma continua y en integrar el feedback del cliente con cada iteración.
+Scrum:  proceso de gestión que reduce la complejidad en el desarrollo de productos para satisfacer las necesidades de los clientes.
+Extreme programing: es una metodología de desarrollo que pertenece a las conocidas como metodologías ágiles, cuyo objetivo es el desarrollo y gestión de proyectos con eficacia, flexibilidad y control.
+Sprint: intervalo prefijado durante el que se crea un incremento de producto "Hecho o Terminado" utilizable, potencialmente entregable.
+Pila de producto: lista ordenada de todo aquello que el propietario de producto cree que necesita el producto. Es el inventario de funcionalidades, mejoras, tecnología y corrección de errores que deben incorporarse al producto a través de los sucesivos sprints.
 
 # **Esquema**
 ***
 
+![image](https://user-images.githubusercontent.com/101205107/160389066-10161096-9691-425d-bbe8-6639fb451701.png)
+
 # **Preguntas**
 ***
 
+¿Por qué nace scrum?
+La metodología scrum nace de la necesidad de marcar un presupuesto y plazo de entrega en productos que son hoy en día abstractos y por lo tanto, difíciles de calcular. Con la metodología scrum te permite probar cosas nuevas durante el desarrollo y realizar ajustes sobre la marcha, de manera que se adapten a necesidades cambiantes (como puede ser el lanzamiento de un producto parecido por un competidor). Scrum parte de mínimo y desarrolla el proyecto adaptándose a las circunstancias conforme estas cambian. Los modelos de gestión predictiva no funcionaban en las llamadas “empresas del conocimiento”, porque se basaban en herramientas y procesos más que en el conocimiento. Es por ello que se necesitaban modelos de gestión predictiva, donde no se inician proyectos con un plan cerrado. En estas nuevas empresas se necesitan entregar productos tangibles y pronto, para poder responder a los cambios, construyendo el proyecto mientras se introducen nuevos cambios y requisitos, de esta manera el cliente tiene una visión clara del proyecto, pero sin saber cuán rápido se va a hacer. Los clientes no necesitan saber ni todas las funcionalidades ni cuanto tardará, pero si necesitan disponer de una primera versión con funcionalidades mínimas lo antes posible, para irlo introduciendo en el mercado y mientras que dicho producto ya está en el mercado se introduzcan funcionalidades nuevas.
+
 # **Enlaces**
 ***
+
+https://www.youtube.com/watch?v=cXinM8juOoc&t=52s video explicativo sobre Scrum Master

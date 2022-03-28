@@ -157,7 +157,7 @@ La estimación se hace con un tiempo ideal con condiciones ideales aunque el tie
 
 > Unidades relativas: unidades que no están completamente definidas, ya que su valor siempre está referenciado respecto a otro valor.
 
-> "Punto": medida longitudinal que equivale a duodécima parte de la línea.
+> "Punto": medida del esfuerzo que considera las diferencias individuales en productividad, quitan presión del proceso de estimación y fomentan un ambiente de equipo y colaboración.
 
 
 # **Esquema**
@@ -193,3 +193,6 @@ https://integrait.com.mx/blog/roles-de-scrum/#:~:text=Scrum%20establece%20cinco%
 
 https://youtu.be/HhC75IonpOU Vídeo explicativo sobre scrum y la forma de trabajar con él.
 https://www.youtube.com/watch?v=uxlOPJC3NzY Video explicativo sobre la planificación de proyectos.
+
+https://www.youtube.com/watch?v=O-D22kLYi2M video explicativo sobre la medición y la medición.
+

@@ -60,16 +60,20 @@ Hay que tener en cuenta que las características de scrum encajen con las de la 
 # **Glosario**
 ***
 
-Gestión ágil: forma iterativa de gestionar los proyectos de desarrollo de software que se basa en realizar entregas de forma continua y en integrar el feedback del cliente con cada iteración.
+Gestión ágil: Forma iterativa de gestionar los proyectos de desarrollo de software que se basa en realizar entregas de forma continua y en integrar el feedback del cliente con cada iteración.
 
-Scrum:  proceso de gestión que reduce la complejidad en el desarrollo de productos para satisfacer las necesidades de los clientes.
+Scrum:  Proceso de gestión que reduce la complejidad en el desarrollo de productos para satisfacer las necesidades de los clientes.
 
-Extreme programing: es una metodología de desarrollo que pertenece a las conocidas como metodologías ágiles, cuyo objetivo es el desarrollo y gestión de proyectos con eficacia, flexibilidad y control.
+Extreme programing: Es una metodología de desarrollo que pertenece a las conocidas como metodologías ágiles, cuyo objetivo es el desarrollo y gestión de proyectos con eficacia, flexibilidad y control.
 
-Sprint: intervalo prefijado durante el que se crea un incremento de producto "Hecho o Terminado" utilizable, potencialmente entregable.
+Sprint: Intervalo prefijado durante el que se crea un incremento de producto "Hecho o Terminado" utilizable, potencialmente entregable.
 
-Pila de producto: lista ordenada de todo aquello que el propietario de producto cree que necesita el producto. Es el inventario de funcionalidades, mejoras, tecnología y corrección de errores que deben incorporarse al producto a través de los sucesivos sprints.
+Pila de producto: Lista ordenada de todo aquello que el propietario de producto cree que necesita el producto.
 
+Desarrollo ágil: Es enfoque para la toma de decisiones en los proyectos de software, basados en el desarrollo iterativo e incremental, donde los requisitos y soluciones evolucionan con el tiempo según la necesidad del proyecto.
+
+Ingeniería secuencial: Proyecto en el que cada fase del proceso se desarrolla de forma consecutiva, de modo que cada etapa de la secuencia no se inicia hasta que no ha concluido la anterior. 
+ 
 # **Esquema**
 ***
 
@@ -85,10 +89,13 @@ La metodología scrum nace de la necesidad de marcar un presupuesto y plazo de e
 Los principales conceptos son: desarrollo, trabajo y conocimiento; y los dos modelos son: gestión predictiva y gestión evolutiva.
 
 En cuanto al Conocimiento, ¿Diferencia hay entre producción basada en procesos y la basada en las personas?
+La diferencia entre dichas formas de producción es que en la producción basada en procesos el conocimiento es explícito, esto quiere decir los procesos ya vienen detallados y especificados de forma clara, y la calidad depende en mayor proporción de la tecnología empleada; en cambio, la producción basada en las personas es táctico, eso significa que la calidad del proceso depende de los conocimientos, la experiencia y la forma con la que los miembros llevan acabo la creación del proyecto, también se ve favorecido por la motivación y el talento de sus miembros.  
 
 
 
 # **Enlaces**
 ***
 
-https://www.youtube.com/watch?v=cXinM8juOoc&t=52s video explicativo sobre Scrum Master
+https://www.youtube.com/watch?v=cXinM8juOoc&t=52s video explicativo sobre Scrum Master.
+https://www.youtube.com/watch?v=X9jaqaSSv28 video sobre la creación de proyectos.
+https://www.youtube.com/watch?v=KVpQ7qPa3uA video sobre la gestión de proyectos.

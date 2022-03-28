@@ -1,4 +1,5 @@
-# El ciclo scrum
+# **El ciclo scrum**
+***
 Los componentes del ciclo estándar de scrum son: 
 ### Equipo scrum, compuesto de los siguientes roles: 
 *  Desarrollador. 

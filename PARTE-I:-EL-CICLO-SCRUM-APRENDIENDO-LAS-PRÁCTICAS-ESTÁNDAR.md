@@ -102,12 +102,6 @@ Idealmente, en scrum:
 
 Si la parte desarrollada requiere documentación, tienen que estar realizados de forma entregable al cliente. El objetivo del incremento es cumplir con las medidas de calidad. La "definición de hecho", debe ser conocida y compartida por todo el equipo, y el incremento no se considera terminado hasta que no se alcanza el criterio de “hecho”.
 
-### Medición y estimación ágil
-La medición tiene el objetivo de planificar de forma realista, marcar el ritmo del avance, sincronizar grupos y cerrar fechas de entrega pero no se debe abusar de ello. Hay dos conceptos clave:
--	 Scrum mide el trabajo que queda y no el realizado para estimar el esfuerzo y tiempo del trabajo y determinar el avance de proyecto.
--	Se mide empleando unidades relativas ya que no podemos prever de forma absoluta el trabajo ni el tiempo exacto que se va a tardar. Se suele usar el <<punto >> para ello. Este dependerá de la organización según las circunstancias y el criterio empleado.
-La estimación se hace con un tiempo ideal con condiciones ideales aunque el tiempo real no va a ser el mimo y hay que ser consciente de ello.
-
 ## Eventos
 Apartado en el que se detallan las prácticas y actividades que constituyen la rutina de trabajo en scrum.
 
@@ -143,6 +137,11 @@ Dura entre una o dos horas pudiendo llegar a un máximo de cuatro, consiste en e
 ### Retrospectiva del sprint
 Reunión que se realiza al finalizar la revisión de cada sprint y antes de la reunión de planificación del siguiente, tiene una duración aproximada de tres horas en la que el equipo de scrum, incluyendo al propietario de producto el cual es tratado como uno más del equipo no como cliente, reflexiona o analiza aspectos sobre su forma de trabajo. Se identifican fortalezas y puntos débiles y se crea un plan de mejoras, para aplicarlo en la siguiente iteración.
 
+## Medición y estimación ágil
+La medición tiene el objetivo de planificar de forma realista, marcar el ritmo del avance, sincronizar grupos y cerrar fechas de entrega pero no se debe abusar de ello. Hay dos conceptos clave:
+-	 Scrum mide el trabajo que queda y no el realizado para estimar el esfuerzo y tiempo del trabajo y determinar el avance de proyecto.
+-	Se mide empleando unidades relativas ya que no podemos prever de forma absoluta el trabajo ni el tiempo exacto que se va a tardar. Se suele usar el <<punto >> para ello. Este dependerá de la organización según las circunstancias y el criterio empleado.
+La estimación se hace con un tiempo ideal con condiciones ideales aunque el tiempo real no va a ser el mimo y hay que ser consciente de ello.
 
 # **Glosario**
 ***
@@ -157,3 +156,4 @@ Reunión que se realiza al finalizar la revisión de cada sprint y antes de la r
 # **Enlaces**
 ***
 https://integrait.com.mx/blog/roles-de-scrum/#:~:text=Scrum%20establece%20cinco%20eventos%20para,y%20la%20Retrospectiva%20del%20Sprint. Roles de Scrum y sus responsabilidades.
+https://youtu.be/HhC75IonpOU Vídeo explicativo sobre scrum y la forma de trabajar con él.

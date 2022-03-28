@@ -31,4 +31,11 @@ Los equipos son autogestionados, con un ámbito de decisión suficiente para ado
 ### Colaboración: 
 Los miembros del equipo trabajan de forma abierta con los demás, sin seguir un rol o un puesto. Mediante la autogestión y la colaboración se puede gestionar con solvencia, sin necesidad de un gestor de proyectos.
 
+# Comprometidos e implicados
+En el desarrollo de un proyecto intervienen muchas personas, pero con niveles diferentes de compromiso y responsabilidad, por eso se diferencia entre “comprometidos” e “implicados”.
+### Comprometidos: 
+Intervienen directamente en la construcción del producto o el desarrollo del servicio.
+### Implicados: 
+Intervienen en otras partes del proyecto menos relevantes, como dirección, gerencia, comerciales, marketing… 
+
 

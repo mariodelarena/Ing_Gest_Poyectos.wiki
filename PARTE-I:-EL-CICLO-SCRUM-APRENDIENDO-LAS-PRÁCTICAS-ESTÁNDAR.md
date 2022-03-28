@@ -108,6 +108,9 @@ Si la parte desarrollada requiere documentación, tienen que estar realizados de
 # **Esquema**
 ***
 
+# **Preguntas**
+***
+
 # **Enlaces**
 ***
 https://integrait.com.mx/blog/roles-de-scrum/#:~:text=Scrum%20establece%20cinco%20eventos%20para,y%20la%20Retrospectiva%20del%20Sprint. Roles de Scrum y sus responsabilidades.

@@ -129,7 +129,20 @@ Se suelen utilizar para alcanzar conclusiones positivas de una situación proble
 # **Preguntas**
 ***
 
+* ¿Por qué no se profundiza en las otras prácticas para flexibilizar Scrum a parte de el gráfico burn down y la estimación de póquer?
+
+Los dos gráficos presentados son más precisos y tienen un seguimiento más cercano del proyecto. El resto también corre el riesgo de ser malinterpretado por ser intuitivos o subjetivos.
+
+* Ejemplos de técnicas a prueba de errores.
+
+> Poka-yoke: Hace imposible el error o lo resalta para reconocerlo.
+
+> Andon: propios de producción. Indican el funcionamiento normal o los fallos del sistema con luces de colores.
+
+
+
 # **Enlaces**
+***
 
 https://www.youtube.com/watch?v=alafvKVTICA Vídeo explicativo de gráfico burn down
 

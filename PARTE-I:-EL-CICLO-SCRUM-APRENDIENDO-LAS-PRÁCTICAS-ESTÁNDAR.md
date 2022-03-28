@@ -151,7 +151,7 @@ La estimación se hace con un tiempo ideal con condiciones ideales aunque el tie
 
 > Pila del sprint: Lista de todas las tareas necesarias para construir las historias de usuario que se van a realizar en un sprint.
 
-> Feedback: 
+> Feedback: es un mecanismo por el cual una cierta proporción de la salida de un sistema se redirige a la entrada, con señales de controlar su comportamiento.
 
 # **Esquema**
 ***

@@ -102,9 +102,7 @@ Dos personas realizan una tarea. Mientras uno la lleva a cabo, el otro supervisa
 
 *  Técnicas a prueba de errores
 
-Modos de trabajo que impiden la producción de errores. Emplea técnicas poka-yoke que hacen imposible el error humano o lo resaltan.
-
-Los sistemas de control andon resaltan con colores.
+Modos de trabajo que impiden la producción de errores.
 
 *  Gráfico de producto
 

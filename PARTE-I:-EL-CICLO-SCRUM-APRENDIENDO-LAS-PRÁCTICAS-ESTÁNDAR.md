@@ -151,6 +151,8 @@ La estimación se hace con un tiempo ideal con condiciones ideales aunque el tie
 
 > Pila del sprint: Lista de todas las tareas necesarias para construir las historias de usuario que se van a realizar en un sprint.
 
+> Feedback: 
+
 # **Esquema**
 ***
 ![image](https://user-images.githubusercontent.com/101209002/160385998-b7fab272-f213-4867-a1b1-31435658ea2d.png)

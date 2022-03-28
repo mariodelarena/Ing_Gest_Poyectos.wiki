@@ -61,9 +61,13 @@ Hay que tener en cuenta que las características de scrum encajen con las de la 
 ***
 
 Gestión ágil: forma iterativa de gestionar los proyectos de desarrollo de software que se basa en realizar entregas de forma continua y en integrar el feedback del cliente con cada iteración.
+
 Scrum:  proceso de gestión que reduce la complejidad en el desarrollo de productos para satisfacer las necesidades de los clientes.
+
 Extreme programing: es una metodología de desarrollo que pertenece a las conocidas como metodologías ágiles, cuyo objetivo es el desarrollo y gestión de proyectos con eficacia, flexibilidad y control.
+
 Sprint: intervalo prefijado durante el que se crea un incremento de producto "Hecho o Terminado" utilizable, potencialmente entregable.
+
 Pila de producto: lista ordenada de todo aquello que el propietario de producto cree que necesita el producto. Es el inventario de funcionalidades, mejoras, tecnología y corrección de errores que deben incorporarse al producto a través de los sucesivos sprints.
 
 # **Esquema**

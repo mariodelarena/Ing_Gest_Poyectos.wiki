@@ -1,4 +1,7 @@
-# Desmontando la gestión de proyectos
+# **Resumen**
+***
+
+##  Desmontando la gestión de proyectos
 Desde los años 80 se han desarrollado infinidad de modelos y prácticas para mejorar la eficacia de los proyectos. Las bases para la creación de dichas prácticas se agrupan en torno a tres conceptos y dos modelos de gestión:
 * Los tres conceptos son: desarrollo, trabajo y conocimiento.
 * Los modelos son: gestión predictiva y gestión evolutiva.
@@ -46,3 +49,15 @@ Hay que tener en cuenta que las características de scrum encajen con las de la 
 *  Solapa las diferentes fases del desarrollo. 
 *  Basa la calidad del resultado en el conocimiento tácito de las personas y su creatividad. 
 *  Además, scrum se caracteriza también por el trabajo en equipos autónomos y autogestionados, que comparten su conocimiento y aprenden juntos. 
+
+# **Glosario**
+***
+
+# **Esquema**
+***
+
+# **Preguntas**
+***
+
+# **Enlaces**
+***

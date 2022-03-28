@@ -175,7 +175,7 @@ Los dos gráficos presentados son más precisos y tienen un seguimiento más cer
 
 **Andon**: propios de producción. Indican el funcionamiento normal o los fallos del sistema con luces de colores.
 
-¿En qué consiste la Ley de Parkinson?
+* ¿En qué consiste la Ley de Parkinson?
 
 Es una ley enunciada por  Cyril Northcote Parkinson que afirma que "el trabajo se expande hasta llenar el tiempo disponible para que se termine". Esto lo vemos con el ejemplo siguiente:
 - Un trabajo para el que nos dan una semana los primeros días buscamos información, luego hacemos el trabajo y a última hora perfeccionamos.

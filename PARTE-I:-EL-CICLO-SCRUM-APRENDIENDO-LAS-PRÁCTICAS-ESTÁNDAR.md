@@ -1,4 +1,4 @@
-# **El ciclo scrum**
+# **Resumen**
 ***
 Los componentes del ciclo estándar de scrum son: 
 ### Equipo scrum, compuesto de los siguientes roles 
@@ -101,6 +101,12 @@ Idealmente, en scrum:
 * Se produce un incremento en cada iteración / sprint.
 
 Si la parte desarrollada requiere documentación, tienen que estar realizados de forma entregable al cliente. El objetivo del incremento es cumplir con las medidas de calidad. La "definición de hecho", debe ser conocida y compartida por todo el equipo, y el incremento no se considera terminado hasta que no se alcanza el criterio de “hecho”.
+
+# **Glosario**
+***
+
+# **Esquema**
+***
 
 # **Enlaces**
 ***

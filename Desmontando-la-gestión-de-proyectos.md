@@ -46,23 +46,3 @@ Hay que tener en cuenta que las características de scrum encajen con las de la 
 *  Solapa las diferentes fases del desarrollo. 
 *  Basa la calidad del resultado en el conocimiento tácito de las personas y su creatividad. 
 *  Además, scrum se caracteriza también por el trabajo en equipos autónomos y autogestionados, que comparten su conocimiento y aprenden juntos. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 

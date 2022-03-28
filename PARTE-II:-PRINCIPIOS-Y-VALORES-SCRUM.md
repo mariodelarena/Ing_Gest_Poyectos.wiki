@@ -117,11 +117,11 @@ Se suelen utilizar para alcanzar conclusiones positivas de una situación proble
 
 # **Glosario**
 ***
-* Pair programming: Trabajo en pareja.
+> Pair programming: Trabajo en pareja.
 
-* WIP: (work in process) es el número máximo de tareas que pueden estar a la vez en la misma fase del proceso.
+> WIP: (work in process) es el número máximo de tareas que pueden estar a la vez en la misma fase del proceso.
 
-* Timeboxing: esquema en el que se agregan tareas clasificadas según el tiempo que se estime que van a tomar.
+> Timeboxing: esquema en el que se agregan tareas clasificadas según el tiempo que se estime que van a tomar.
 
 # **Esquema**
 ***

@@ -153,12 +153,22 @@ La estimación se hace con un tiempo ideal con condiciones ideales aunque el tie
 
 > Feedback: Mecanismo por el cual una cierta proporción de la salida de un sistema se redirige a la entrada, con señales de controlar su comportamiento.
 
+> Desarrollo incremental: Ciclo de vida de desarrollo software en el cual un proyecto es descompuesto en una serie de incrementos; cada uno de ellos suministra una porción del resultado final.
+
 # **Esquema**
 ***
 ![image](https://user-images.githubusercontent.com/101209002/160385998-b7fab272-f213-4867-a1b1-31435658ea2d.png)
 
 # **Preguntas**
 ***
+**¿Mediante que tácticas Scrum maneja la evolución del proyecto ?
+Para manejar de manera correcta la evolución de un proyecto Scrum utiliza: revisión de las iteraciones, desarrollo incremental, solapamiento de fases, autogestión y colaboración entre sus miembros.
+
+**¿De donde proviene el concepto de comprometidos e implicados?
+Proviene de una historia que ilustra la diferencia entre compromiso e implicación en
+el proyecto. Esta historia trata sobre una conversación entre un cerdo y una gallina que quieren abrir un restaurante juntos, pero cuando el la gallina le dijo que el restaurante se llamaría "Huevos con jamón", el cerdo le respondió que no, ya que él estaría realmente comprometido, mientras que la gallina solo estaría implicada.
+Esta historia refleja muy bien la importancia que tienen cada miembro en un proyecto, y de esta misma surgieron estos nombres.
+
 **¿Cuál es la principal diferencia entre la revisión y la retrospectiva del sprint?**
 
 Que la revisión del sprint consiste en analizar qué se está construyendo y sus funcionalidades, mientras que una reunión retrospectiva se centra en el marco del trabajo, el cómo está trabajando el equipo, analizando debilidades y fortalezas para que este mejore en la realización del siguiente sprint.

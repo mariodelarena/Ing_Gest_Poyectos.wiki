@@ -155,6 +155,11 @@ La estimación se hace con un tiempo ideal con condiciones ideales aunque el tie
 
 > Desarrollo incremental: Ciclo de vida de desarrollo software en el cual un proyecto es descompuesto en una serie de incrementos; cada uno de ellos suministra una porción del resultado final.
 
+> Unidades relativas: unidades que no están completamente definidas, ya que su valor siempre está referenciado respecto a otro valor.
+
+> "Punto": medida longitudinal que equivale a duodécima parte de la línea.
+
+
 # **Esquema**
 ***
 ![image](https://user-images.githubusercontent.com/101209002/160385998-b7fab272-f213-4867-a1b1-31435658ea2d.png)
@@ -176,6 +181,10 @@ Que la revisión del sprint consiste en analizar qué se está construyendo y su
 **¿Qué responsabilidades tiene el Scrum master?**
 
 Se asegura que el cumplimiento de las normas es entendido por la organización y se trabaja conforme a ellas. Además, asesora y da la formación necesaria al propietario del producto y a los desarrolladores, y configura, diseña y mejora de forma continua las prácticas ágiles de la organización. También es responsabilidad suya moderar las reuniones de scrum diarias, gestionar las dificultades de dinámica de grupo que puedan surgir en el equipo, y solucionar los impedimentos detectados durante el scrum diario para que el sprint siga avanzando.
+
+**¿Por qué se mide solo el tiempo del trabajo que queda y no también el que se ha hecho?
+
+Medir el trabajo realizado no es muy difícil pero en la gestión de proyectos ágiles, el tiempo del trabajo realizado, no es de más utilidad. Esto se debe a que durante el proceso, pueden surgir inconvenientes o atajos que alterarían el tiempo predicho al principio y con ello el grado de avance.
 
 
 # **Enlaces**

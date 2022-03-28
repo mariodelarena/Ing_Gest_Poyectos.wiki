@@ -145,6 +145,11 @@ La estimación se hace con un tiempo ideal con condiciones ideales aunque el tie
 
 # **Glosario**
 ***
+> Scrum diario: Reuniones de tiempo cerrado que se realizan de pie junto a un tablero o pizarra con información de las tareas del sprint y el trabajo pendiente en cada una.
+
+> Propietario del producto: Toma las decisiones del cliente y su responsabilidad es el valor del producto.
+
+> Pila del sprint: Lista de todas las tareas necesarias para construir las historias de usuario que se van a realizar en un sprint.
 
 # **Esquema**
 ***
@@ -156,4 +161,5 @@ La estimación se hace con un tiempo ideal con condiciones ideales aunque el tie
 # **Enlaces**
 ***
 https://integrait.com.mx/blog/roles-de-scrum/#:~:text=Scrum%20establece%20cinco%20eventos%20para,y%20la%20Retrospectiva%20del%20Sprint. Roles de Scrum y sus responsabilidades.
+
 https://youtu.be/HhC75IonpOU Vídeo explicativo sobre scrum y la forma de trabajar con él.

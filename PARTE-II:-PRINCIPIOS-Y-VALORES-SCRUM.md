@@ -152,6 +152,11 @@ Principios
 
 > Timeboxing: esquema en el que se agregan tareas clasificadas según el tiempo que se estime que van a tomar.
 
+> Itarativo: que se repite o se ha repetido muchas veces
+
+> Asertividad: La asertividad es una forma de comportamiento caracterizada por una declaración firme o la afirmación de una declaración sin necesidad de prueba.
+
+
 # **Esquema**
 ***
 
@@ -170,7 +175,12 @@ Los dos gráficos presentados son más precisos y tienen un seguimiento más cer
 
 **Andon**: propios de producción. Indican el funcionamiento normal o los fallos del sistema con luces de colores.
 
+¿En qué consiste la Ley de Parkinson?
 
+Es una ley enunciada por  Cyril Northcote Parkinson que afirma que "el trabajo se expande hasta llenar el tiempo disponible para que se termine". Esto lo vemos con el ejemplo siguiente:
+- Un trabajo para el que nos dan una semana los primeros días buscamos información, luego hacemos el trabajo y a última hora perfeccionamos.
+- Para el mismo trabajo pero con un menor tiempo buscamos lo esencial e investigamos más rápido.
+Una mismo tarea es capaz de completarse en un menor tiempo pero en la primera situación tenemos un mayor plazo que en la segunda.
 
 # **Enlaces**
 ***
@@ -181,3 +191,4 @@ https://www.youtube.com/watch?v=KUpntPje0Es Vídeo explicativo de estimación en
 
 https://www.youtube.com/watch?v=jdyodO-uFBk Vídeo explicativo de gráfico de producto
 
+https://superhabitos.com/ley-de-parkinson

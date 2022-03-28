@@ -157,6 +157,10 @@ La estimación se hace con un tiempo ideal con condiciones ideales aunque el tie
 
 # **Preguntas**
 ***
+**¿Cuál es la principal diferencia entre la revisión y la retrospectiva del sprint?**
+
+Que la revisión del sprint consiste en analizar qué se está construyendo y sus funcionalidades, mientras que una reunión retrospectiva se centra en el marco del trabajo, el cómo está trabajando el equipo, analizando debilidades y fortalezas para que este mejore en la realización del siguiente sprint.
+
 
 # **Enlaces**
 ***

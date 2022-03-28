@@ -108,6 +108,32 @@ La medición tiene el objetivo de planificar de forma realista, marcar el ritmo 
 -	Se mide empleando unidades relativas ya que no podemos prever de forma absoluta el trabajo ni el tiempo exacto que se va a tardar. Se suele usar el <<punto >> para ello. Este dependerá de la organización según las circunstancias y el criterio empleado.
 La estimación se hace con un tiempo ideal con condiciones ideales aunque el tiempo real no va a ser el mimo y hay que ser consciente de ello.
 
+EVENTOS
+Apartado en el que se detallan las prácticas y actividades que constituyen la rutina de trabajo en scrum.
+SPRINT
+Es el nombre que recibe cada una de las etapas en las que dividimos un trabajo permitiendo marcar el ritmo del avance diario al cual se incluyen las reuniones de retrospectiva. Evento clave de scrum para mantener un ritmo de avance continuo en un tiempo acotado. Para empezar a trabajar con scrum es recomendable usarlo a modo de contenedor de todos los demás.
+REUNIÓN DE PLANIFICACIÓN DEL SPRINT
+Esta reunión conducida por el scrum master, el cual tiene numerosas funciones esenciales dentro de la reunión relacionadas con la convocatoria de la misma, asegurarse de que existan los recursos necesarios, que se llegue a un acuerdo el cual todos hayan comprendido al completo y ayudar a mantener el diálogo y a comprender la visión y necesidades del cliente. Deben asistir el propietario del producto y los desarrolladores, puede durar hasta una jornada de trabajo completa y marca el inicio de cada sprint, el objetivo de éste y las tareas necesarias para conseguirlo.
+En ella se toman como base las prioridades y necesidades de negocio del cliente y se determinan cuáles y cómo van a ser las funcionalidades que se incorporarán al producto al terminar el sprint, y debe dar respuesta a tres cuestiones:
+1.	¿Por qué es valioso este sprint?
+El propietario del producto expone de que forma el producto puede incrementar su valor con el resultado del srpint.
+2.	¿Qué se puede hacer en el sprint?
+Los desarrolladores determinan los elementos de la pila del producto que van a realizar, en este proceso pueden refinarse los elementos de la pila.
+3.	¿Cómo se va a realizar el trabajo seleccionado?
+Los desarrolladores descomponen cada elemento de la pila del producto en tareas.
+Se recomienda dividir la reunión en dos partes: una primera que se entregará a terminar el sprint, y una segunda que tratará cómo se conseguirá el incremento, estimando el tiempo de trabajo y los requisitos necesarios. 
+Primera mitad: ¿por qué es valiosos este sprint y qué se puede hacer en él?
+El propietario del producto (responsable de presentación) expone las historias de usuario de mayor prioridad, explicando qué se necesita y qué prevé que se podrá desarrollar en el siguiente sprint, siendo el objetivo que todos comprendan el incremento que se desea obtener con el sprint. La exposición debe estar abierta a preguntas y se pueden solicitar aclaraciones, lo cual hace que sea un punto importante para favorecer la fertilización cruzada de ideas y añadir valor a la visión del producto. Tras reordenar y replantear las historias de la pila, se define el “objetivo del sprint” que sintetiza cuál es el valor que se va a entregar al cliente. La elaboración de éste de forma conjunta es la garantía de que todo el equipo comprende y comparte la finalidad del trabajo.
+Segunda mitad: ¿cómo se conseguirá el incremento?
+Esta parte debe considerarse como una “reunión de equipo” en la que están todos los desarrolladores y ser ellos quienes desglosen cada elemento de la pila del producto en tareas y estime el esfuerzo para cada una de ellas, teniendo en cuenta las prioritarias y una distribución del trabajo homogénea entre otros, componiendo así la pila del sprint.
+SCRUM DIARIO
+Breve reunión diaria, de no más de 15 min, en la que el equipo confirma que se está avanzando a un ritmo adecuado, visualizando los posibles impedimentos o dificultades para poder solucionarlos cuanto antes. El scrum master realizará las gestiones adecuadas para resolver estas últimas tras la reunión. Se realiza de pie junto a un tablero con la pila del sprint y el gráfico de avance, para que todos puedan compartir la información y anotar. Acuden todos los desarrolladores, los cuales son responsables ya que no se trata de una reunión de inspección o control, sino de comunicación entre el equipo para compartir el estado del trabajo, y otras personas relacionadas con el proyecto, aunque estas no intervienen. El protocolo más frecuente consiste en que cada miembro informe de lo realizado el día anterior, lo que tiene previsto hacer a continuación y si prevé algún impedimento. Se actualiza sobre la pila del sprint el esfuerzo que estima pendiente o se marcan como finalizadas las ya completadas y con esa información actualizada se refresca el gráfico de avance o burn down con el que el equipo monitoriza el avance del srpint.
+REVISIÓN DEL SPRINT
+Dura entre una o dos horas pudiendo llegar a un máximo de cuatro, consiste en el análisis e inspección del “incremento” generado, y adaptación de la pila del producto si resulta necesario, asiste todo el equipo scrum. Marca a intervalos regulares el ritmo de construcción y a partir de los desarrolladores, se exponen el objetivo del sprint, la lista de funcionalidades que se incluían y las que se han desarrollado, haciendo una introducción general del sprint y demostrando el funcionamiento de las partes construidas, permitiendo que los interesados aporten sugerencias para seguir evolucionando. El propietario del producto y el equipo en general obtienen un feedback relevante para revelar la pila del producto. Se identifican las historias de usuario que se pueden considerar "hechas" y las que no. 
+RETROSPECTIVA DEL SPRINT
+Reunión que se realiza al finalizar la revisión de cada sprint y antes de la reunión de planificación del siguiente, tiene una duración aproximada de tres horas en la que el equipo de scrum, incluyendo al propietario de producto el cual es tratado como uno más del equipo no como cliente, reflexiona o analiza aspectos sobre su forma de trabajo. Se identifican fortalezas y puntos débiles y se crea un plan de mejoras, para aplicarlo en la siguiente iteración.
+
+
 # **Glosario**
 ***
 

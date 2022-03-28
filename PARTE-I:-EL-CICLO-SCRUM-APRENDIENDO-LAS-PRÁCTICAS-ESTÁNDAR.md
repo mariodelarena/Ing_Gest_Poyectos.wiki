@@ -173,3 +173,4 @@ Se asegura que el cumplimiento de las normas es entendido por la organización y
 https://integrait.com.mx/blog/roles-de-scrum/#:~:text=Scrum%20establece%20cinco%20eventos%20para,y%20la%20Retrospectiva%20del%20Sprint. Roles de Scrum y sus responsabilidades.
 
 https://youtu.be/HhC75IonpOU Vídeo explicativo sobre scrum y la forma de trabajar con él.
+https://www.youtube.com/watch?v=uxlOPJC3NzY Video explicativo sobre la planificación de proyectos.

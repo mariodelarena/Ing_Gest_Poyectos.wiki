@@ -117,14 +117,14 @@ Es el nombre que recibe cada una de las etapas en las que dividimos un trabajo p
 ### Reunión de planificación del sprint
 Esta reunión conducida por el scrum master, el cual tiene numerosas funciones esenciales dentro de la reunión relacionadas con la convocatoria de la misma, asegurarse de que existan los recursos necesarios, que se llegue a un acuerdo el cual todos hayan comprendido al completo y ayudar a mantener el diálogo y a comprender la visión y necesidades del cliente. Deben asistir el propietario del producto y los desarrolladores, puede durar hasta una jornada de trabajo completa y marca el inicio de cada sprint, el objetivo de éste y las tareas necesarias para conseguirlo.
 En ella se toman como base las prioridades y necesidades de negocio del cliente y se determinan cuáles y cómo van a ser las funcionalidades que se incorporarán al producto al terminar el sprint, y debe dar respuesta a tres cuestiones:
+
 1. ¿Por qué es valioso este sprint?
-
 El propietario del producto expone de que forma el producto puede incrementar su valor con el resultado del srpint.
+
 2. ¿Qué se puede hacer en el sprint?
-
 Los desarrolladores determinan los elementos de la pila del producto que van a realizar, en este proceso pueden refinarse los elementos de la pila.
-3. ¿Cómo se va a realizar el trabajo seleccionado?
 
+3. ¿Cómo se va a realizar el trabajo seleccionado?
 Los desarrolladores descomponen cada elemento de la pila del producto en tareas.
 
 Se recomienda dividir la reunión en dos partes: una primera que se entregará a terminar el sprint, y una segunda que tratará cómo se conseguirá el incremento, estimando el tiempo de trabajo y los requisitos necesarios. 

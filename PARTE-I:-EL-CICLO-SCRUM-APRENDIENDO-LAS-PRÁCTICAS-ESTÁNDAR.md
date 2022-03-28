@@ -147,11 +147,11 @@ La estimación se hace con un tiempo ideal con condiciones ideales aunque el tie
 ***
 > Scrum diario: Reuniones de tiempo cerrado que se realizan de pie junto a un tablero o pizarra con información de las tareas del sprint y el trabajo pendiente en cada una.
 
-> Propietario del producto: Toma las decisiones del cliente y su responsabilidad es el valor del producto.
+> Propietario del producto: Persona que toma las decisiones del cliente y su responsabilidad es el valor del producto.
 
 > Pila del sprint: Lista de todas las tareas necesarias para construir las historias de usuario que se van a realizar en un sprint.
 
-> Feedback: es un mecanismo por el cual una cierta proporción de la salida de un sistema se redirige a la entrada, con señales de controlar su comportamiento.
+> Feedback: Mecanismo por el cual una cierta proporción de la salida de un sistema se redirige a la entrada, con señales de controlar su comportamiento.
 
 # **Esquema**
 ***

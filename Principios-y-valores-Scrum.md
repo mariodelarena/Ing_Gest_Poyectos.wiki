@@ -72,7 +72,7 @@ Se usa un símbolo de duda, otro de descanso y otro infinito (la tarea excede el
 
 Este método es más ameno y evita discusiones y faltas de participación.
 
-### Estimación sin puntos de historia
+*  Estimación sin puntos de historia
 
 Los puntos de historia no son una buena medida de productividad: son relativos y dependen de cada equipo. 
 

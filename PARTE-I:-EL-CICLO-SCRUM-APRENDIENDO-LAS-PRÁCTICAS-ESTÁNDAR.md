@@ -1,20 +1,20 @@
 # **El ciclo scrum**
 ***
 Los componentes del ciclo estándar de scrum son: 
-### Equipo scrum, compuesto de los siguientes roles: 
-*  Desarrollador. 
-*  Propietario del producto. 
-*  Scrum master. 
-### Artefactos:
-*  Pila del producto. 
-*  Pila del sprint. 
-*  Incremento. 
-### Eventos:
-*  Sprint. 
-*  Reunión de planificación del sprint. 
-*  Scrum diario. 
-*  Revisión del sprint. 
-* Retrospectiva del sprint.
+### Equipo scrum, compuesto de los siguientes roles 
+* Desarrollador
+* Propietario del producto
+* Scrum master
+### Artefactos
+* Pila del producto
+* Pila del sprint
+* Incremento
+### Eventos
+* Sprint
+* Reunión de planificación del sprint
+* Scrum diario
+* Revisión del sprint
+* Retrospectiva del sprint
 
 En primer lugar, se hace una visión general del resultado que se desea, y a partir de ahí, se especifican y detallan las funcionalidades a obtener.
 Cada ciclo de desarrollo o iteración (sprint) finaliza con la entrega de una parte operativa del producto (incremento). 

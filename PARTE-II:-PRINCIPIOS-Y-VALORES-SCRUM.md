@@ -1,5 +1,24 @@
 # **Resumen**
  ***
+No se debe caer en el error de centrarse sólo en las herramientas del trabajo ya que todo lo explicado anteriormente no funcionaría  a menos que haya unos valores y unos principios organizativos. 
+### Principios
+-	Se debe crear de entregar de forma temprana y continua al cliente para que comparta su visión.
+-	Reflexionar sobre los métodos de trabajo para una mejora continua
+-	El desarrollo de forma iterativa e incremental a partir de un “mínimo viable”
+-	Llevar un ritmo de trabajo sostenible que evite la Ley de Parkinson
+-	Un empleo de técnicas con atención continua para garantizar la excelencia.
+-	Una operativa viable donde se comparta la información con claridad.
+-	Sincronizar varios equipos y sus sprints.
+-	Personas que tengan un conocimiento táctico.
+### Valores
+Valores como la asertividad, la valoración del talento la claridad… dan resultados de inteligencia colectiva y valor innovador de forma más modesta. Para ello se necesita un soporte directivo que apoye a las personas con formación y recursos suficientes.
+
+### Las personas y sus roles.
+Se necesitaran personas con talento, comprometidas y conscientes de sus responsabilidades de las que podemos distinguir:
+-	Propietario del producto: responsable de la pila del producto y hace posible la entrega temprana y continua. Su actitud debe facilitar una consumición honesta y fluida.
+-	Desarrolladores: responsables del incremento del cliente y un ritmo de trabajo sostenible.
+-	Scrum master: modera la reunión de scrum diarias y gestionar la resolución de identificados en estas para garantizar el avance del equipo.
+
 ### Artefactos
 Facilitan el desarrollo de los principios ágiles.
 * Pila del producto
@@ -112,6 +131,18 @@ Herramienta de planificación del propietario. Representa la evolución previsib
 
 Representa las relaciones causa-efecto. Tras identificar el problema se enumeran posibles causas.
 Se suelen utilizar para alcanzar conclusiones positivas de una situación problemática. Se emplean los elementos del árbol para representar los medios o recursos mediante los que solucionar un problema y los posibles resultados.
+
+No se debe caer en el error de centrarse sólo en las herramientas del trabajo ya que todo lo explicado anteriormente no funcionaría  a menos que haya unos valores y unos principios organizativos. 
+Principios
+-	Se debe crear de entregar de forma temprana y continua al cliente para que comparta su visión.
+-	Reflexionar sobre los métodos de trabajo para una mejora continua
+-	El desarrollo de forma iterativa e incremental a partir de un “mínimo viable”
+-	Llevar un ritmo de trabajo sostenible que evite la Ley de Parkinson
+-	Un empleo de técnicas con atención continua para garantizar la excelencia.
+-	Una operativa viable donde se comparta la información con claridad.
+-	Sincronizar varios equipos y sus sprints.
+-	Personas que tengan un conocimiento táctico.
+
 
 # **Glosario**
 ***

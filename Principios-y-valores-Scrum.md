@@ -119,7 +119,11 @@ Se suelen utilizar para alcanzar conclusiones positivas de una situación proble
 
 # **Glosario**
 ***
+* Pair programming: Trabajo en pareja.
 
+* WIP: (work in process) es el número máximo de tareas que pueden estar a la vez en la misma fase del proceso.
+
+* Timeboxing: esquema en el que se agregan tareas clasificadas según el tiempo que se estime que van a tomar.
 
 # **Esquema**
 ***
@@ -135,9 +139,9 @@ Los dos gráficos presentados son más precisos y tienen un seguimiento más cer
 
 * Ejemplos de técnicas a prueba de errores.
 
-> Poka-yoke: Hace imposible el error o lo resalta para reconocerlo.
+**Poka-yoke**: Hace imposible el error o lo resalta para reconocerlo.
 
-> Andon: propios de producción. Indican el funcionamiento normal o los fallos del sistema con luces de colores.
+**Andon**: propios de producción. Indican el funcionamiento normal o los fallos del sistema con luces de colores.
 
 
 

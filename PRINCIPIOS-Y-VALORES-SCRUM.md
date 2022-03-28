@@ -96,8 +96,6 @@ Gestiona, de forma visual, un flujo continuo de avance sin sprints.
 
 Se posicionan las tareas en un tablero ordenadas según su estado de izquierda a derecha. La ausencia de sprints provoca retrasos.
 
-El WIP es el número máximo de tareas que pueden estar a la vez en la misma fase.
-
 *  Trabajo en pareja
 
 Dos personas realizan una tarea. Mientras uno la lleva a cabo, el otro supervisa.

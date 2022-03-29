@@ -82,13 +82,16 @@ Hay que tener en cuenta que las características de scrum encajen con las de la 
 # **Preguntas**
 ***
 
-**¿Por qué nace scrum?
+**¿Por qué nace scrum?**
+
 La metodología scrum nace de la necesidad de marcar un presupuesto y plazo de entrega en productos que son hoy en día abstractos y por lo tanto, difíciles de calcular. Con la metodología scrum te permite probar cosas nuevas durante el desarrollo y realizar ajustes sobre la marcha, de manera que se adapten a necesidades cambiantes (como puede ser el lanzamiento de un producto parecido por un competidor). Scrum parte de mínimo y desarrolla el proyecto adaptándose a las circunstancias conforme estas cambian. Los modelos de gestión predictiva no funcionaban en las llamadas “empresas del conocimiento”, porque se basaban en herramientas y procesos más que en el conocimiento. Es por ello que se necesitaban modelos de gestión predictiva, donde no se inician proyectos con un plan cerrado. En estas nuevas empresas se necesitan entregar productos tangibles y pronto, para poder responder a los cambios, construyendo el proyecto mientras se introducen nuevos cambios y requisitos, de esta manera el cliente tiene una visión clara del proyecto, pero sin saber cuán rápido se va a hacer. Los clientes no necesitan saber ni todas las funcionalidades ni cuanto tardará, pero si necesitan disponer de una primera versión con funcionalidades mínimas lo antes posible, para irlo introduciendo en el mercado y mientras que dicho producto ya está en el mercado se introduzcan funcionalidades nuevas.
 
-**¿Cuáles son los tres conceptos y los modelos principales para la gestión de proyectos?
+**¿Cuáles son los tres conceptos y los modelos principales para la gestión de proyectos?**
+
 Los principales conceptos son: desarrollo, trabajo y conocimiento; y los dos modelos son: gestión predictiva y gestión evolutiva.
 
-**En cuanto al Conocimiento, ¿Diferencia hay entre producción basada en procesos y la basada en las personas?
+**En cuanto al Conocimiento, ¿Diferencia hay entre producción basada en procesos y la basada en las personas?**
+
 La diferencia entre dichas formas de producción es que en la producción basada en procesos el conocimiento es explícito, esto quiere decir los procesos ya vienen detallados y especificados de forma clara, y la calidad depende en mayor proporción de la tecnología empleada; en cambio, la producción basada en las personas es táctico, eso significa que la calidad del proceso depende de los conocimientos, la experiencia y la forma con la que los miembros llevan acabo la creación del proyecto, también se ve favorecido por la motivación y el talento de sus miembros.  
 
 

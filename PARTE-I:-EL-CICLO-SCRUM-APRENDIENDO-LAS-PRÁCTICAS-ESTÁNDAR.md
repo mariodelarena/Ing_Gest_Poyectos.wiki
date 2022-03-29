@@ -166,10 +166,10 @@ La estimación se hace con un tiempo ideal con condiciones ideales aunque el tie
 
 # **Preguntas**
 ***
-**¿Mediante que tácticas Scrum maneja la evolución del proyecto ?
+**¿Mediante que tácticas Scrum maneja la evolución del proyecto ?**
 Para manejar de manera correcta la evolución de un proyecto Scrum utiliza: revisión de las iteraciones, desarrollo incremental, solapamiento de fases, autogestión y colaboración entre sus miembros.
 
-**¿De donde proviene el concepto de comprometidos e implicados?
+**¿De donde proviene el concepto de comprometidos e implicados?**
 Proviene de una historia que ilustra la diferencia entre compromiso e implicación en
 el proyecto. Esta historia trata sobre una conversación entre un cerdo y una gallina que quieren abrir un restaurante juntos, pero cuando el la gallina le dijo que el restaurante se llamaría "Huevos con jamón", el cerdo le respondió que no, ya que él estaría realmente comprometido, mientras que la gallina solo estaría implicada.
 Esta historia refleja muy bien la importancia que tienen cada miembro en un proyecto, y de esta misma surgieron estos nombres.
@@ -182,7 +182,7 @@ Que la revisión del sprint consiste en analizar qué se está construyendo y su
 
 Se asegura que el cumplimiento de las normas es entendido por la organización y se trabaja conforme a ellas. Además, asesora y da la formación necesaria al propietario del producto y a los desarrolladores, y configura, diseña y mejora de forma continua las prácticas ágiles de la organización. También es responsabilidad suya moderar las reuniones de scrum diarias, gestionar las dificultades de dinámica de grupo que puedan surgir en el equipo, y solucionar los impedimentos detectados durante el scrum diario para que el sprint siga avanzando.
 
-**¿Por qué se mide solo el tiempo del trabajo que queda y no también el que se ha hecho?
+**¿Por qué se mide solo el tiempo del trabajo que queda y no también el que se ha hecho?**
 
 Medir el trabajo realizado no es muy difícil pero en la gestión de proyectos ágiles, el tiempo del trabajo realizado, no es de más utilidad. Esto se debe a que durante el proceso, pueden surgir inconvenientes o atajos que alterarían el tiempo predicho al principio y con ello el grado de avance.
 

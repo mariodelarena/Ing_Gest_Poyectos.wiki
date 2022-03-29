@@ -100,5 +100,7 @@ La diferencia entre dichas formas de producción es que en la producción basada
 ***
 
 https://www.youtube.com/watch?v=cXinM8juOoc&t=52s video explicativo sobre Scrum Master.
+
 https://www.youtube.com/watch?v=X9jaqaSSv28 video sobre la creación de proyectos.
+
 https://www.youtube.com/watch?v=KVpQ7qPa3uA video sobre la gestión de proyectos.

@@ -195,5 +195,5 @@ https://youtu.be/HhC75IonpOU Vídeo explicativo sobre scrum y la forma de trabaj
 
 https://www.youtube.com/watch?v=uxlOPJC3NzY Video explicativo sobre la planificación de proyectos.
 
-https://www.youtube.com/watch?v=O-D22kLYi2M video explicativo sobre la medición y la medición.
+https://www.youtube.com/watch?v=O-D22kLYi2M video explicativo sobre la medición y la estimación ágil.
 

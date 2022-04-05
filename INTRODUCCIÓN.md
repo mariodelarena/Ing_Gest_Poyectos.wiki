@@ -16,12 +16,6 @@ Scrum es un modelo de desarrollo ágil que
 *  planifica un desarrollo incremental y solapa las diferentes fases de desarrollo, produciendo resultados de forma iterativa y frecuente. El primer marco presentaba fases y artefactos: sprints, entre otros.
 *  También se incluyen las reuniones de refinamiento de la pila de producto.
 
-A diferencia de la gestión de proyectos de antaño en vez de:
-*  una gestión completa es incremental, donde no está disponible el plan al inicio, donde se hacen entregas por partes y de forma iterativa, es decir, en tiempos a ritmo fijo.
-*  un ciclo en cascada, se trabaja de forma concurrente, es decir, solapando tiempos.
-*  la producción en procesos se basa en personas (conocimiento tácito y no explícito, difícil de comunicar), donde la calidad depende de la experiencia, donde no hay un manual de instrucciones.
-En ingeniería secuencial la gestión es predictiva, pero aquí nos encontramos en ingeniería recurrente, donde emplea solapamiento de fases y desarrollo incremental, combinando la producción basada en procesos (ingeniería concurrente) con producción basada en personas (agilidad), reduciendo o eliminando tareas y centrándose en el conocimiento.
-
 
 ##  Desmontando la gestión de proyectos
 Desde los años 80 se han desarrollado infinidad de modelos y prácticas para mejorar la eficacia de los proyectos. Las bases para la creación de dichas prácticas se agrupan en torno a tres conceptos y dos modelos de gestión:

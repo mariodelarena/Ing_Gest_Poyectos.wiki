@@ -91,8 +91,7 @@ Hay que tener en cuenta que las características de scrum encajen con las de la 
  
 # **Esquema**
 ***
-
-![image](https://user-images.githubusercontent.com/101205107/160389066-10161096-9691-425d-bbe8-6639fb451701.png)
+![image](https://user-images.githubusercontent.com/100435649/161796792-d9c5dfe6-ab18-4cad-807d-368a3bf2cd46.png)
 
 # **Preguntas**
 ***
